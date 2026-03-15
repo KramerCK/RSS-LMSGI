@@ -4,13 +4,14 @@
   <title>RSS Lenguaje de Marcas 1º de ASIR</title>
   <link>Enalce</link>
   <description>En este canal se publicarán noticias de tecnología y ciberseguridad.</description>
-  <copyright>By José Antonio Delgado Cies<copyright>
-
+  <copyright>By José Antonio Delgado Cies</copyright>
+  
     <item>
       <title>Analisis Huawei FreeBuds Pro 5</title>
       <link>https://www.xataka.com/analisis/huawei-freebuds-pro-5-analisis-caracteristicas-precio-especificaciones</link>
       <description>Analisis de los nuevos Huawei FreeBuds Pro 5: unos auriculares ejemplares.</description>
-      <copyright>© www.xataka.com</copyright>
+      <category>Tecnologia</category>
+      <author>www.xataka.com</author>
       <pubDate>Mon, 9 Mar 2026</pubDate>
       <enclosure url="https://i.blogs.es/b901d0/img_20260309_130224/1200_800.jpeg" type="image/jpeg" length="50000" />
     </item>
@@ -19,6 +20,7 @@
       <title>Edicion de imagenes en Photoshop a traves de IA</title>
       <link>https://www.reasonwhy.es/actualidad/adobe-lleva-edicion-conversacional-photoshop-nuevo-asistente-inteligencia-artificial</link>
       <description>El Asistente de IA en Photoshop permite editar imágenes describiendo los cambios con texto o voz.</description>
+      <category>Tecnologia</category>
       <author>Reason Why</author>
       <pubDate>Wed, 11 Mar 2026</pubDate>
       <enclosure url="https://www.reasonwhy.es/media/cache/destacada/inteligencia-artificial-photoshop.jpg" type="image/jpeg" length="50000" />
@@ -28,6 +30,7 @@
       <title>Nuevos smartphones Nothing</title>
       <link>https://es.wired.com/articulos/nothing-presenta-sus-nuevos-phone-4a-y-phone-4a-pro-junto-a-los-headphone-a-en-colores-vibrantes</link>
       <description>Nothing presenta su nueva gama de smartphones y los colores disponibles.</description>
+      <category>Tecnologia</category>
       <author>Julian Chokkattu</author>
       <pubDate>Thu, 05 Mar 2026</pubDate>
       <enclosure url="https://media.es.wired.com/photos/69a9a179c7edfc073a9085e1/1:1/w_1600,c_limit/Nothing-Phone-(4a)-Pro-Gear.jpg" type="image/jpeg" length="50000" />
@@ -37,6 +40,7 @@
       <title>Podcast: Bit Digital</title>
       <link>https://www.ivoox.com/predicciones-elon-musk-sobre-robots-e-ia-audios-mp3_rf_166896958_1.html</link>
       <description>Predicciones de Elon Musk sobre robots e IA.</description>
+      <category>Tecnologia</category>
       <author>Bit Digital</author>
       <pubDate>Sat, 17 Jan 2026</pubDate>
       <enclosure url="https://www.ivoox.com/predicciones-elon-musk-sobre-robots-e-ia-audios-mp3_rf_166896958_1.html#" type="audio/ogg" length="3600" />
@@ -46,6 +50,7 @@
       <title>Ciberseguridad, Multiverso</title>
       <link>https://www.youtube.com/watch?v=mKuMwq30ZDY</link>
       <description>La investigadora Brisbane Ovilla, analiza el futuro de la ciberseguridad. Advierte que las computadoras cuánticas podrían vulnerar los sistemas actuales, por lo que es necesario adoptar algoritmos postcuánticos.</description>
+      <category>Ciberseguridad</category>
       <author>MILENIO</author>
       <pubDate>Fri, 26 Sep 2025</pubDate>
       <enclosure url="https://cdn.milenio.com/uploads/media/2021/02/24/milenio-el-sitio-de-noticias.jpg" type="image/jpeg" length="50000" />
@@ -55,6 +60,7 @@
       <title>Los ciberataques cada vez avanzan más</title>
       <link>https://revistabyte.es/ciberseguridad/ciberataques-global/</link>
       <description>A medida que pasa el tiempo los ciberataques van aumentando cada vez más.</description>
+      <category>Ciberseguridad</category>
       <author> Vanesa García</author>
       <pubDate>Wed, 03 May 2023</pubDate>
       <enclosure url="https://revistabyte.es/wp-content/uploads/2020/11/crowdstrike-2020-mas-ciberataques-registrados-que-en-2019.jpg" type="image/jpeg" length="50000" />
